@@ -39,8 +39,8 @@ const slideBackward=()=>{
                         <div className='user-info'>
                             <img src={user_1} alt="" />
                             <div>
-                            <h3>William Jackson</h3>
-                            <span>Edusity, USA</span>
+                            <h3>MIRZA</h3>
+                            <span>Edusity, INDIA</span>
                         </div>
                     </div>
                     <p>Chosing to pursue my degree at Edusity was one of the best decisions i have ever made.
@@ -55,8 +55,8 @@ const slideBackward=()=>{
                         <div className='user-info'>
                             <img src={user_2} alt="" />
                             <div>
-                            <h3>William Jackson</h3>
-                            <span>Edusity,USA</span>
+                            <h3>MD TAHEER</h3>
+                            <span>Edusity,INDIA</span>
                         </div>
                     </div>
                     <p>Chosing to pursue my degree at Edusity was one of the best decisions i have ever made.
@@ -71,8 +71,8 @@ const slideBackward=()=>{
                         <div className='user-info'>
                             <img src={user_3} alt="" />
                             <div>
-                            <h3>William Jackson</h3>
-                            <span>Edusity,USA</span>
+                            <h3>KHUSI JAIN</h3>
+                            <span>Edusity,INDIA</span>
                         </div>
                     </div>
                     <p>Chosing to pursue my degree at Edusity was one of the best decisions i have ever made.
@@ -88,8 +88,8 @@ const slideBackward=()=>{
                         <div className='user-info'>
                             <img src={user_4} alt="" />
                             <div>
-                            <h3>William Jackson</h3>
-                            <span>Edusity,USA</span>
+                            <h3>ABDUL</h3>
+                            <span>Edusity,INDIA</span>
                         </div>
                     </div>
                     <p>Chosing to pursue my degree at Edusity was one of the best decisions i have ever made.
